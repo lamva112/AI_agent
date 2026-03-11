@@ -1,0 +1,247 @@
+Giai đoạn 1 — AI foundation (Tuần 1–2)
+
+Mục tiêu: hiểu các câu hỏi:
+
+LLM là gì
+
+LSTM là gì
+
+LLM hoạt động thế nào
+
+fine-tuning vs RAG
+
+Học các khái niệm:
+
+1. NLP basics
+
+tokenization
+
+embeddings
+
+sequence models
+
+2. LSTM
+
+Hiểu đơn giản:
+
+input text
+→ word embedding
+→ LSTM memory cell
+→ hidden state
+→ prediction
+
+LSTM giải quyết vấn đề long-term dependency trong text.
+
+Thường implement bằng:
+
+TensorFlow
+
+PyTorch
+
+Chỉ cần hiểu concept, không cần deep math.
+
+Giai đoạn 2 — LLM fundamentals (Tuần 3)
+
+Mục tiêu: trả lời câu:
+
+Explain how LLM works in simple terms
+
+Hiểu pipeline:
+
+Text
+↓
+Tokenization
+↓
+Embedding
+↓
+Transformer layers
+↓
+Next token prediction
+
+Các model phổ biến:
+
+GPT‑4
+
+Llama 3
+
+Claude
+
+Chỉ cần biết:
+
+context window
+
+inference
+
+cost
+
+Giai đoạn 3 — RAG (Tuần 4–5)
+
+Đây là phần interview hỏi nhiều nhất.
+
+Pipeline RAG
+Documents
+↓
+Text extraction
+↓
+Chunking
+↓
+Embeddings
+↓
+Vector DB
+↓
+Retriever
+↓
+LLM
+↓
+Answer
+
+Framework nên học:
+
+LangChain
+
+Vector database phổ biến:
+
+Qdrant
+
+FAISS
+
+Pinecone
+
+Bạn chỉ cần build 1 RAG demo.
+
+Giai đoạn 4 — Document processing (Tuần 6)
+
+Mục tiêu: trả lời câu:
+
+If I have 10,000 billing reports, how to extract PDF?
+
+Pipeline:
+
+PDF
+↓
+Text extraction
+↓
+Cleaning
+↓
+Chunking
+↓
+Embedding
+↓
+Vector database
+
+Library phổ biến:
+
+PyMuPDF
+
+pdfplumber
+
+Nếu PDF scan → OCR.
+
+Ví dụ:
+
+Tesseract OCR
+
+Azure AI Document Intelligence
+
+Phần này Lam đã làm trong project OCR rồi, nên lợi thế lớn.
+
+Giai đoạn 5 — AI agent (Tuần 7)
+
+Mục tiêu: trả lời câu:
+
+How do you set up AI agent?
+
+Architecture đơn giản:
+
+User question
+↓
+Planner
+↓
+Retriever
+↓
+Tool execution
+↓
+LLM reasoning
+↓
+Response
+
+Framework phổ biến:
+
+LangGraph
+
+CrewAI
+
+Chỉ cần build 1 simple agent.
+
+Giai đoạn 6 — Model evaluation (Tuần 8)
+
+Interviewer thường hỏi:
+
+How do you measure model performance?
+
+Metric:
+
+ML
+
+accuracy
+
+precision
+
+recall
+
+F1 score
+
+LLM
+
+BLEU
+
+ROUGE
+
+RAGAS
+
+Giai đoạn 7 — Project hoàn chỉnh (Tuần 9–10)
+
+Làm project:
+
+AI Document QA system
+
+Architecture:
+
+PDF
+↓
+Document extraction
+↓
+Chunking
+↓
+Embeddings
+↓
+Vector DB (Qdrant)
+↓
+Retriever
+↓
+LLM
+↓
+Chat API
+
+Stack gợi ý:
+
+Python
+
+FastAPI
+
+LangChain
+
+Qdrant
+
+Lịch học thực tế cho job 2
+
+Thứ 2 – Thứ 6
+
+2 giờ / ngày
+
+1h đọc concept
+1h code demo
+
+Cuối tuần
+
+3–4 giờ build project.
